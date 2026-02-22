@@ -1,0 +1,24 @@
+# Ignore build artifacts
+*.o
+*.obj
+*.dll
+*.efi
+*.lib
+*.debug
+*.exe
+*.pdb
+
+# Ignore editor files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Ignore temporary files
+*.log
+*.out
+*.aux
+*.toc
+
+# Don't ignore binaries folder (we want to keep the pre-built EFI files)
+!binaries/*.efi
