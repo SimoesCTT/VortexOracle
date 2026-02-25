@@ -1,0 +1,12 @@
+[Defines]
+  DEC_SPECIFICATION              = 0x00010005
+  PACKAGE_NAME                   = MdeModulePkg
+  PACKAGE_GUID                   = BA570227-1493-4B78-8422-C85C0A4B4B9A
+  PACKAGE_VERSION                = 0.1
+
+[Includes]
+  Include
+
+[Protocols]
+  ## VortexOracle Protocol GUID from CTT Paper
+  gVortexOracleProtocolGuid = { 0x7ce398d8, 0xb276, 0x4b5c, { 0x9e, 0x02, 0x14, 0xe7, 0x47, 0x98, 0x6c, 0xe8 } }
